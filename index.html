@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Challenge yourself with fun interactive quizzes!">
+    <title>Quizzy - Challenge Your Brain</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">🧠</span>
+            Quizzy<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#featured">Featured</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-btn" id="themeToggle"
+                    aria-label="Toggle dark mode">🌙</button>
+
+            <a href="#categories" class="nav-cta">Start Quiz →</a>
+
+            <button class="menu-btn" id="menuToggle"
+                    aria-label="Toggle navigation">☰</button>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="hero-tag">✨ LEARN • PLAY • WIN</span>
+
+                <h1>
+                    Challenge Your Brain.
+                    <span>Have Some Fun!</span>
+                </h1>
+
+                <p>
+                    Explore exciting quizzes, test your knowledge
+                    and discover how smart you really are.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#categories" class="primary-btn">
+                        Start Playing 🚀
+                    </a>
+
+                    <a href="#featured" class="secondary-btn">
+                        Explore Quizzes
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>4+</h3>
+                        <p>Categories</p>
+                    </div>
+
+                    <div>
+                        <h3>100+</h3>
+                        <p>Questions</p>
+                    </div>
+
+                    <div>
+                        <h3>100%</h3>
+                        <p>Fun</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="floating-card card-one">
+                    🎯
+                    <span>Play & Learn</span>
+                </div>
+
+                <div class="brain-circle">
+                    🧠
+                </div>
+
+                <div class="floating-card card-two">
+                    🏆
+                    <span>Become a Champion</span>
+                </div>
+
+                <div class="floating-star star-one">⭐</div>
+                <div class="floating-star star-two">✨</div>
+            </div>
+
+        </section>
+
+
+        <!-- Categories -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <span class="section-tag">EXPLORE & LEARN</span>
+                <h2>Choose Your <span>Challenge</span></h2>
+                <p>Pick a category and test your knowledge!</p>
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card html-card">
+                    <div class="category-icon">🌐</div>
+                    <h3>HTML Quiz</h3>
+                    <p>Test your knowledge of HTML elements and structure.</p>
+                    <div class="category-bottom">
+                        <span>20 Questions</span>
+                        <a href="quiz.html?category=html" aria-label="Start HTML quiz">→</a>
+                    </div>
+                </article>
+
+                <article class="category-card css-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>CSS Quiz</h3>
+                    <p>Explore styling, layouts, colors and animations.</p>
+                    <div class="category-bottom">
+                        <span>20 Questions</span>
+                        <a href="quiz.html?category=css" aria-label="Start CSS quiz">→</a>
+                    </div>
+                </article>
+
+                <article class="category-card js-card">
+                    <div class="category-icon">⚡</div>
+                    <h3>JavaScript Quiz</h3>
+                    <p>Challenge your JavaScript programming skills.</p>
+                    <div class="category-bottom">
+                        <span>20 Questions</span>
+                        <a href="quiz.html?category=javascript" aria-label="Start JavaScript quiz">→</a>
+                    </div>
+                </article>
+
+                <article class="category-card gk-card">
+                    <div class="category-icon">🌍</div>
+                    <h3>General Knowledge</h3>
+                    <p>Discover interesting facts about the world.</p>
+                    <div class="category-bottom">
+                        <span>20 Questions</span>
+                        <a href="quiz.html?category=gk" aria-label="Start general knowledge quiz">→</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- Featured Section -->
+        <section class="featured section" id="featured">
+
+            <div class="featured-content">
+                <span class="section-tag">🔥 FEATURED CHALLENGE</span>
+
+                <h2>Ready for the Ultimate Challenge?</h2>
+
+                <p>
+                    Put your knowledge to the test and see
+                    how many questions you can answer correctly.
+                </p>
+
+                <a href="quiz.html?category=javascript" class="primary-btn">
+                    Take the Challenge →
+                </a>
+            </div>
+
+            <div class="featured-emoji">🏆</div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <span class="section-tag">ABOUT QUIZZY</span>
+                <h2>Learning Made <span>Fun!</span></h2>
+                <p>
+                    Quizzy makes learning exciting through interactive
+                    challenges, instant feedback and friendly competition.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="logo">
+            🧠 Quizzy<span class="logo-dot">.</span>
+        </a>
+
+        <p>© 2026 Quizzy. Learn something new every day! 💜</p>
+
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
